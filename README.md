@@ -1,6 +1,6 @@
 # KrakenD oauth2 client credentials
 
-A http client for the [KrakenD](https://github.com/luraproject/lura) framework supporting the oauth2 client credentials workflow.
+An HTTP client for KrakenD and the [Lura Project](https://luraproject.org/) that supports the OAuth2 client credentials grant. See the [documentation](https://www.krakend.io/docs/authorization/client-credentials/).
 
 ## How to use it?
 
